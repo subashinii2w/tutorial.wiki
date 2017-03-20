@@ -24,4 +24,4 @@ Flowers may grow separately on the plant, or they may grow together in an inflor
 *Tulip
 *Rose
 *Sunflower
-![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2016%2F07%2F23%2F00%2F12%2Fsun-flower-1536088_960_720.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fen%2Fphotos%2Fflower%2F&docid=UU3jTKBa-EDrGM&tbnid=I2EEIYXBTQjuiM%3A&vet=10ahUKEwj0wbCUuOTSAhUN4GMKHWNuC94QMwgwKAIwAg..i&w=960&h=629&client=firefox-b-ab&bih=965&biw=1920&q=flower%20&ved=0ahUKEwj0wbCUuOTSAhUN4GMKHWNuC94QMwgwKAIwAg&iact=mrc&uact=8#h=629&imgrc=I2EEIYXBTQjuiM:&vet=10ahUKEwj0wbCUuOTSAhUN4GMKHWNuC94QMwgwKAIwAg..i&w=960)
+![](http://cdn2.stylecraze.com/wp-content/uploads/2013/07/dahlia-flowers.jpg)
