@@ -5,6 +5,8 @@ A flower is a special kind of plant part. Flowers are also called the bloom or b
 
 Flowers are the reproductive structure of flowering plants, which are plants of the division Magnoliophyta, also called the Angiosperms.
 
+![](http://cdn2.stylecraze.com/wp-content/uploads/2013/07/dahlia-flowers.jpg)
+
 In many plants, a flower is its most colourful part. We say the plant 'flowers', 'is flowering' or 'is in flower' when this colourful part begins to grow bigger and open out. There are many different kinds of flowers in different areas in the world. Even in the coldest places, for example the Arctic, flowers can grow during a few months.
 
 Flowers may grow separately on the plant, or they may grow together in an inflorescence.
@@ -24,4 +26,3 @@ Flowers may grow separately on the plant, or they may grow together in an inflor
 *Tulip
 *Rose
 *Sunflower
-![](http://cdn2.stylecraze.com/wp-content/uploads/2013/07/dahlia-flowers.jpg)
